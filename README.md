@@ -74,7 +74,7 @@ The evaluation also includes task-wise accuracy analysis, class-wise F1-scores, 
 ```text
 multimodal-pilot-continual-learning/
 │
-├── MAMBA.ipynb
+├── pilot_cognitive_state_continual_learning.ipynb
 │   └── Main implementation and experiments
 │
 ├── README.md
@@ -88,7 +88,7 @@ multimodal-pilot-continual-learning/
 The implementation is provided as a Google Colab-compatible Jupyter Notebook.
 
 1. Clone or download this repository.
-2. Open `MAMBA.ipynb` using Google Colab.
+2. Open `pilot_cognitive_state_continual_learning.ipynb` using Google Colab.
 3. Obtain the required NASA physiological dataset files through the appropriate dataset source and permissions.
 4. Upload or mount the dataset files in Google Colab.
 5. Update the dataset paths in the notebook if necessary.
